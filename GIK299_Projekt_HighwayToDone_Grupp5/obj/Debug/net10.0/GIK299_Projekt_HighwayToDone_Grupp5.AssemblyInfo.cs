@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GIK299_Projekt_HighwayToDone_Grupp5")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2d87b2ad5891f15da017f1fb9d862955a74dc9b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1955fcdbba29b1a12cbd690d44c7127d9815eb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("GIK299_Projekt_HighwayToDone_Grupp5")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GIK299_Projekt_HighwayToDone_Grupp5")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
